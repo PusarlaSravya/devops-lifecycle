@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DevOps Lifecycle</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      margin-bottom: 40px;
+    }
+
+    .lifecycle {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 800px;
+      margin: auto;
+      gap: 20px;
+    }
+
+    .stage {
+      width: 160px;
+      height: 160px;
+      background-color: #0070f3;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .stage:hover {
+      transform: scale(1.05);
+    }
+
+    .stage-title {
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .explanation {
+      font-size: 0.85rem;
+      padding: 0 10px;
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>DevOps Lifecycle Diagram</h1>
+
+  <div class="lifecycle">
+    <div class="stage">
+      <div class="stage-title">Plan</div>
+      <div class="explanation">Define project goals, features, and tasks.</div>
+    </div>
+    <div class="stage">
+      <div class="stage-title">Develop</div>
+      <div class="explanation">Write and commit code using version control.</div>
+    </div>
+    <div class="stage">
+      <div class="stage-title">Build</div>
+      <div class="explanation">Compile and package code into build artifacts.</div>
+    </div>
+    <div class="stage">
+      <div class="stage-title">Test</div>
+      <div class="explanation">Automate tests to ensure software quality.</div>
+    </div>
+    <div class="stage">
+      <div class="stage-title">Release</div>
+      <div class="explanation">Prepare the final product for delivery.</div>
+    </div>
+    <div class="stage">
+      <div class="stage-title">Deploy</div>
+      <div class="explanation">Push application to production environment.</div>
+    </div>
+    <div class="stage">
+      <div class="stage-title">Operate</div>
+      <div class="explanation">Manage and support infrastructure.</div>
+    </div>
+    <div class="stage">
+      <div class="stage-title">Monitor</div>
+      <div class="explanation">Track performance and user behavior.</div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 DevOps Lifecycle Visualizer
+  </footer>
+
+</body>
+</html>
